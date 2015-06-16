@@ -1,3 +1,3 @@
 # Guides
 
-[GitLab Pages Workflow]
+[[GitLab Pages Workflow|gitlab-pages-workflow]]
