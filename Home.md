@@ -1,0 +1,3 @@
+# Guides
+
+[GitLab Pages Workflow]
